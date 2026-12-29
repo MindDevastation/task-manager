@@ -1,0 +1,11 @@
+.git
+.env
+*.sqlite*
+.venv
+venv
+env
+__pycache__
+*.pyc
+staticfiles
+node_modules
+task_manager_db_data.json

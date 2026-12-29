@@ -1,0 +1,14 @@
+services:
+  appseed-app:
+    build: .
+    ports:
+      - "127.0.0.1:5085:5005"
+    environment:
+      APP_ENV: development
+      SECRET_KEY: "${SECRET_KEY:?Create a local .env from env.sample and set SECRET_KEY}"
+      ALLOWED_HOSTS: localhost,127.0.0.1
+      DB_SQLITE_PATH: /data/db.sqlite3
+    volumes:
+      - taskmanager-data:/data
+volumes:
+  taskmanager-data:
